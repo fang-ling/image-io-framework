@@ -30,6 +30,8 @@
 
 C_ASSUME_NONNULL_BEGIN
 
+CORE_FOUNDATION_IMPLICIT_BRIDGING_ENABLED
+
 #if C_TARGET_OS_APPLE
 
 typedef CGImageSourceRef ImageIOImageSource;
@@ -43,6 +45,8 @@ C_INLINE CoreFoundationDictionary ImageIOImageSourceCopyPropertiesAtIndex(ImageI
 }
 
 #endif
+
+CORE_FOUNDATION_IMPLICIT_BRIDGING_DISABLED
 
 C_ASSUME_NONNULL_END
 
