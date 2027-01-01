@@ -34,8 +34,12 @@ C_ASSUME_NONNULL_BEGIN
 
 typedef CGImageSourceRef ImageIOImageSource;
 
-C_INLINE ImageIOImageSource ImageIOImageSourceCreateWithURL(CoreFoundationURL url, CoreFoundationDictionary options) {
+C_INLINE ImageIOImageSource ImageIOImageSourceCreateWithURL(CoreFoundationURL url, CoreFoundationDictionary nillable options) {
   return CGImageSourceCreateWithURL(url, options);
+}
+
+C_INLINE CoreFoundationDictionary ImageIOImageSourceCopyPropertiesAtIndex(ImageIOImageSource imageSource, CInteger index, CoreFoundationDictionary nillable options) {
+  return CGImageSourceCopyPropertiesAtIndex(imageSource, index, options);
 }
 
 #endif
