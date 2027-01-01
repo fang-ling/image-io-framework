@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 #define kImageIOImagePropertyExifDictionary kCGImagePropertyExifDictionary
 
+#define kImageIOImagePropertyExifFNumber kCGImagePropertyExifFNumber
+
 #define kImageIOImagePropertyExifISOSpeedRatings kCGImagePropertyExifISOSpeedRatings
 
 #define kImageIOImagePropertyExifFocalLengthIn35mmFilm kCGImagePropertyExifFocalLenIn35mmFilm
