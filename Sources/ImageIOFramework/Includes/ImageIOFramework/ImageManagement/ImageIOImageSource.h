@@ -34,6 +34,10 @@ C_ASSUME_NONNULL_BEGIN
 
 typedef CGImageSourceRef ImageIOImageSource;
 
+C_INLINE ImageIOImageSource ImageIOImageSourceCreateWithURL(CoreFoundationURL url, CoreFoundationDictionary options) {
+  return CGImageSourceCreateWithURL(url, options);
+}
+
 #endif
 
 C_ASSUME_NONNULL_END
