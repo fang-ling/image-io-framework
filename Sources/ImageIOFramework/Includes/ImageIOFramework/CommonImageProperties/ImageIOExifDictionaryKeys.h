@@ -39,6 +39,8 @@ C_ASSUME_NONNULL_BEGIN
 
 #define kImageIOImagePropertyExifFocalLengthIn35mmFilm kCGImagePropertyExifFocalLenIn35mmFilm
 
+#define kImageIOImagePropertyExifExposureTime kCGImagePropertyExifExposureTime
+
 #define kImageIOImagePropertyExifExposureBiasValue kCGImagePropertyExifExposureBiasValue
 
 #define kImageIOImagePropertyExifDateTimeOriginal kCGImagePropertyExifDateTimeOriginal
