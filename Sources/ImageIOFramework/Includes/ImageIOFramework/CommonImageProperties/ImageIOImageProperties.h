@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 #define kImageIOImagePropertyPixelWidth kCGImagePropertyPixelWidth
 
+#define kImageIOImagePropertyPixelHeight kCGImagePropertyPixelHeight
+
 #endif
 
 C_ASSUME_NONNULL_END
