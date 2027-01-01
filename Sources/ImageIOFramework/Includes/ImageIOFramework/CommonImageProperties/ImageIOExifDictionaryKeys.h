@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 #define kImageIOImagePropertyExifDictionary kCGImagePropertyExifDictionary
 
+#define kImageIOImagePropertyExifISOSpeedRatings kCGImagePropertyExifISOSpeedRatings
+
 #define kImageIOImagePropertyExifDateTimeOriginal kCGImagePropertyExifDateTimeOriginal
 
 #define kImageIOImagePropertyExifOffsetTimeOriginal kCGImagePropertyExifOffsetTimeOriginal
