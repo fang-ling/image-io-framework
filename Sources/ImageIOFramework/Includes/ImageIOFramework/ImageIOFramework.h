@@ -19,6 +19,8 @@
 #ifndef IMAGE_IO_FRAMEWORK_H
 #define IMAGE_IO_FRAMEWORK_H
 
+#include <ImageIOFramework/CommonImageProperties/ImageIOImageProperties.h>
+
 #include <ImageIOFramework/ImageManagement/ImageIOImageSource.h>
 
 #endif
