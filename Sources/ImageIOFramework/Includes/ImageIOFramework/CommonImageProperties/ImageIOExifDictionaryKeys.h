@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 #define kImageIOImagePropertyExifDictionary kCGImagePropertyExifDictionary
 
+#define kImageIOImagePropertyExifDateTimeOriginal kCGImagePropertyExifDateTimeOriginal
+
 #endif
 
 C_ASSUME_NONNULL_END
