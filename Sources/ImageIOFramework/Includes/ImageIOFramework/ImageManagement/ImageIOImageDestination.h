@@ -21,6 +21,7 @@
 
 #include <CFramework/CFramework.h>
 #include <CoreFoundationFramework/CoreFoundationFramework.h>
+#include <CoreGraphicsFramework/CoreGraphicsFramework.h>
 
 #if C_TARGET_OS_APPLE
 
@@ -38,6 +39,10 @@ typedef CGImageDestinationRef ImageIOImageDestination;
 
 C_INLINE ImageIOImageDestination ImageIOImageDestinationCreateWithData(CoreFoundationMutableData data, CoreFoundationString type, CInteger count, CoreFoundationDictionary nillable options) {
   return CGImageDestinationCreateWithData(data, type, count, options);
+}
+
+C_INLINE void ImageIOImageDestinationAddImage(ImageIOImageDestination destination, CoreGraphicsImage image, CoreFoundationDictionary nillable properties) {
+  CGImageDestinationAddImage(destination, image, properties);
 }
 
 #endif
