@@ -21,6 +21,7 @@
 
 #include <CFramework/CFramework.h>
 #include <CoreFoundationFramework/CoreFoundationFramework.h>
+#include <CoreGraphicsFramework/CoreGraphicsFramework.h>
 
 #if C_TARGET_OS_APPLE
 
@@ -38,6 +39,10 @@ typedef CGImageSourceRef ImageIOImageSource;
 
 C_INLINE ImageIOImageSource ImageIOImageSourceCreateWithURL(CoreFoundationURL url, CoreFoundationDictionary nillable options) {
   return CGImageSourceCreateWithURL(url, options);
+}
+
+C_INLINE CoreGraphicsImage ImageIOImageSourceCreateImageAtIndex(ImageIOImageSource imageSource, CInteger index, CoreFoundationDictionary nillable options) {
+  return CGImageSourceCreateImageAtIndex(imageSource, index, options);
 }
 
 C_INLINE CoreFoundationDictionary ImageIOImageSourceCopyPropertiesAtIndex(ImageIOImageSource imageSource, CInteger index, CoreFoundationDictionary nillable options) {

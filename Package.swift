@@ -27,14 +27,16 @@ let package = Package(
   ],
   dependencies: [
     .package(path: "../c-framework"),
-    .package(path: "../core-foundation-framework")
+    .package(path: "../core-foundation-framework"),
+    .package(path: "../core-graphics-framework")
   ],
   targets: [
     .target(
       name: "ImageIOFramework",
       dependencies: [
         .product(name: "CFramework", package: "c-framework"),
-        .product(name: "CoreFoundationFramework", package: "core-foundation-framework")
+        .product(name: "CoreFoundationFramework", package: "core-foundation-framework"),
+        .product(name: "CoreGraphicsFramework", package: "core-graphics-framework")
       ],
       publicHeadersPath: "Includes"
     )
