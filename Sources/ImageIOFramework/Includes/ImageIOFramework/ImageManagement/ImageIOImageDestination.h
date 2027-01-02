@@ -20,6 +20,7 @@
 #define IMAGE_IO_IMAGE_DESTINATION_H
 
 #include <CFramework/CFramework.h>
+#include <CoreFoundationFramework/CoreFoundationFramework.h>
 
 #if C_TARGET_OS_APPLE
 
@@ -29,11 +30,19 @@
 
 C_ASSUME_NONNULL_BEGIN
 
+CORE_FOUNDATION_IMPLICIT_BRIDGING_ENABLED
+
 #if C_TARGET_OS_APPLE
 
 typedef CGImageDestinationRef ImageIOImageDestination;
 
+C_INLINE ImageIOImageDestination ImageIOImageDestinationCreateWithData(CoreFoundationMutableData data, CoreFoundationString type, CInteger count, CoreFoundationDictionary nillable options) {
+  return CGImageDestinationCreateWithData(data, type, count, options);
+}
+
 #endif
+
+CORE_FOUNDATION_IMPLICIT_BRIDGING_DISABLED
 
 C_ASSUME_NONNULL_END
 
