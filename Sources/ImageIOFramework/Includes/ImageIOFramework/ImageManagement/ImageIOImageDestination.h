@@ -45,6 +45,10 @@ C_INLINE void ImageIOImageDestinationAddImage(ImageIOImageDestination destinatio
   CGImageDestinationAddImage(destination, image, properties);
 }
 
+C_INLINE CBoolean ImageIOImageDestinationFinalize(ImageIOImageDestination destination) {
+  return CGImageDestinationFinalize(destination);
+}
+
 #endif
 
 CORE_FOUNDATION_IMPLICIT_BRIDGING_DISABLED
